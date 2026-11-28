@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --font-display: "Archivo", "Inter", system-ui, sans-serif;
+  --color-boundary: #d90429;
+  --color-boundary-dark: #a8001f;
+  --color-boundary-deep: #6e0013;
+  --color-pitch: #1d7a3d;
+  --color-cream: #fff7f5;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: #fff7f5; color: #1a0a0d; }
+h1, h2, h3, h4 { text-wrap: balance; font-family: var(--font-display); }
+p, li, span, dd { text-wrap: pretty; }
+
+.font-display { font-family: var(--font-display); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
