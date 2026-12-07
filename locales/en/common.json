@@ -1,1 +1,262 @@
-{"comm":{"chaseStart":"The chase is on! The target is {target} runs.","dot":"Dot ball! {bowler} beats {batter} — no run.","four":"FOUR! {batter} drives it beautifully through the covers — the crowd is on its feet.","inningsEnd":"Innings over — the total is set.","one":"One run. {batter} nudges it into the gap and they scamper through.","overEnd":"End of the over. New bowler coming on.","six":"SIX! {batter} launches {bowler} high over long-on — that is a huge hit!","two":"Two runs! {batter} works it wide of long-on and they come back for the second.","wicket":"WICKET! {bowler} strikes — {batter} has to walk back to the pavilion."},"fixtures":{"all":"All teams","completed":"Completed","noFixtures":"No fixtures for this team yet.","subtitle":"Upcoming demo matches. Filter by team.","title":"Fixtures","upcoming":"Upcoming","venue":"Venue","vs":"vs"},"footer":{"demo":"Demo data","note":"Boundary is an original demo rebuild. All scores, players, fixtures and news are simulated demo data.","source":"Inspired by the cover frame of a Facebook reel by “Umair Web app developer” — the video itself could not be watched, so this is a faithful interpretation of that style."},"hero":{"ctaLive":"See the live score","ctaTable":"League table","demoNote":"Demo data — every score, player and result on this page is simulated for demonstration.","eyebrow":"Boundary Premier League · Season 2026","statMatches":"20","statMatchesLabel":"Overs per innings","statScore":"138","statScoreLabel":"Runs on the board in the demo match","statTeams":"6","statTeamsLabel":"Teams in the league","subtitle":"Live demo scores, big red energy, and every number that matters — batsmen, bowlers, the league table and the next fixtures. All in one place.","title":"Yes, even a cricket website can look like this."},"live":{"balls":"Balls","ballsLeft":"balls left","batsmen":"Batting","bowler":"Bowling","chase":"Chasing","commentary":"Commentary","economy":"Economy","firstInnings":"First innings","fours":"4s","innings1":"1st Innings","innings2":"2nd Innings","inningsBreak":"Innings break — the chase begins","liveNow":"LIVE","maidens":"Maidens","matchOver":"Match over","needRuns":"runs needed","newBatter":"New batter","noCommentary":"No balls bowled yet in this innings. Simulate a ball to start the commentary.","overComplete":"Over complete","overHistory":"Overs so far","overs":"Overs","partnership":"Partnership","reqRate":"Required rate","reset":"Reset match","result":"Result","runRate":"Run rate","runs":"Runs","secondInnings":"Second innings","simulate":"Simulate ball","simulateOver":"Simulate over","sixes":"6s","status":"Status","striker":"on strike","subtitle":"A demo match, ball by ball. Hit “Simulate ball” and watch the score move.","target":"Target","thisOver":"This over","tie":"Match tied","title":"Live Scoreboard","toss":"Toss","venue":"Venue","wickets":"Wickets","winByRuns":"wins by {margin} runs","winByWickets":"wins by {margin} wickets"},"match":{"statusText":"Demo match in progress","teamA":"Red Titans","teamB":"Coastal Kings","tossText":"Red Titans won the toss and chose to bat","venueName":"Boundary Oval, Red City"},"nav":{"brand":"Boundary","fixtures":"Fixtures","langName":"العربية","live":"Live Score","news":"News","players":"Players","table":"Points Table","tagline":"Bold red cricket"},"news":{"a1e":"A bold red-ball display at Boundary Oval set up a thrilling chase — the middle order fired, the crowd roared, and the Kings now need a calm head to win it.","a1t":"Titans post 138 and dare the Kings to chase it","a2e":"Coaches are talking about one delivery all week: late swing, perfect length, and a middle stump cartwheeling. We break down why it worked.","a2t":"The new ball that changed the league","a3e":"Fifty off just 22 balls — including five sixes — announced a new star in the Boundary Premier League. Here is how the innings unfolded.","a3t":"Falcons' young opener smashes the fastest fifty of the season","a4e":"Fresh paint, bigger screens and a brand-new fan zone: the home of bold red cricket is ready for finals week, and tickets are going fast.","a4t":"Boundary Oval gets a red makeover for the finals","readMore":"Read more","subtitle":"Demo stories from around the league.","title":"News"},"players":{"average":"Average","matches":"Matches","name":"Player","role":"Role","roleAllrounder":"All-rounder","roleBatter":"Batter","roleBowler":"Bowler","roleKeeper":"Wicket-keeper","runs":"Runs","sortHint":"Sorted by","strikeRate":"Strike rate","subtitle":"Top performers of the Boundary Premier League. Tap a column to sort.","team":"Team","title":"Players"},"table":{"lost":"Lost","nrr":"Net run rate","played":"Played","points":"Points","subtitle":"Boundary Premier League standings. Tap a column to sort.","team":"Team","title":"Points Table","won":"Won"}}
+{
+  "nav": {
+    "product": "Scores",
+    "features": "What's on it",
+    "how": "Match day",
+    "pricing": "Plans",
+    "faq": "FAQ",
+    "cta": "Open the scores",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Day 3 · stumps",
+    "title": "Every ball, without the noise",
+    "subtitle": "Boundary carries the scores ball by ball, the squads, the table and the spell that turned the match. No autoplay video, no pop-up over the scorecard, no sign-up to read a number.",
+    "proof": "4 formats · 1,800 matches a year · 3s refresh",
+    "trust": "Read in 40 countries",
+    "photoAlt": "A floodlit cricket ground at dusk",
+    "caption": "Day 3, 84 overs, 271 for 6"
+  },
+  "panel": {
+    "label": "Live",
+    "note": "Ball-by-ball commentary loads with the scorecard, not after it.",
+    "items": [
+      {
+        "name": "Karachi, Day 3",
+        "meta": "271/6 · lead by 118 · 84 overs",
+        "value": "Stumps"
+      },
+      {
+        "name": "Lahore, T20",
+        "meta": "18.2 overs · need 34 from 10",
+        "value": "Live"
+      },
+      {
+        "name": "Colombo, ODI",
+        "meta": "Innings break · 288/7",
+        "value": "Break"
+      },
+      {
+        "name": "Manchester, Test",
+        "meta": "Starts 11:00 local · toss in 40 min",
+        "value": "Soon"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "1,800",
+        "label": "matches a year, all formats"
+      },
+      {
+        "value": "3s",
+        "label": "score refresh during play"
+      },
+      {
+        "value": "0",
+        "label": "autoplay ads on the scorecard"
+      },
+      {
+        "value": "4",
+        "label": "formats, one table each"
+      }
+    ],
+    "note": "Ball-by-ball commentary is kept for every match for two seasons."
+  },
+  "problem": {
+    "eyebrow": "Why Boundary",
+    "title": "A score should take one screen and no patience",
+    "text": "Most cricket sites put a video player over the scorecard, a poll under it, and a sign-up wall in front of the table. You came for 271 for 6.",
+    "items": [
+      {
+        "title": "The score first",
+        "text": "Runs, wickets, overs and the required rate at the top of the page, in the largest type on the screen."
+      },
+      {
+        "title": "The spell, not the hype",
+        "text": "A short note on the passage that changed the day, written by someone who watched it, under the scorecard."
+      },
+      {
+        "title": "Squads that stay put",
+        "text": "Both elevens with roles and this season's numbers, on the same page as the score, not three clicks away."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "What's on it",
+    "title": "What you get",
+    "items": [
+      {
+        "title": "Ball by ball",
+        "text": "Every delivery with the batter, the bowler and what happened, kept for two seasons."
+      },
+      {
+        "title": "The table",
+        "text": "Points, net run rate and form for each format, updated when the match ends."
+      },
+      {
+        "title": "Squads and roles",
+        "text": "Both elevens, with the keeper, the all-rounders and who bowls at the death."
+      },
+      {
+        "title": "Spell notes",
+        "text": "Two paragraphs on the passage that decided the day, not a rewrite of the scorecard."
+      },
+      {
+        "title": "Alerts you set",
+        "text": "A wicket, a fifty, or the last five overs. You choose, and it is one notification."
+      },
+      {
+        "title": "Works on 3G",
+        "text": "The scorecard is text first, so it loads on a ground with one bar of signal."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Match day",
+    "title": "Match day on Boundary",
+    "items": [
+      {
+        "title": "Before the toss",
+        "text": "The eleven, the pitch note and the weather, in one card, an hour before the first ball."
+      },
+      {
+        "title": "Through the day",
+        "text": "Score and commentary in the same column. The card refreshes every three seconds without moving your place."
+      },
+      {
+        "title": "After stumps",
+        "text": "The spell note, the table and what the result does to the standings."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Readers",
+    "title": "What readers say",
+    "items": [
+      {
+        "quote": "I open it on the train with one bar of signal and the score is there before the page has finished drawing. That is the whole review.",
+        "name": "Imran Qureshi",
+        "role": "Karachi",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The spell notes are the only cricket writing I read now. Two paragraphs, and it is always the part of the day I missed.",
+        "name": "Dana Whitfield",
+        "role": "Manchester",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans",
+    "title": "Free to read",
+    "subtitle": "Scores, squads and the table are free. The paid tier adds the archive and the alerts.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "Save 30%",
+    "note": "Prices in USD per reader.",
+    "popular": "Most readers pick this",
+    "tiers": [
+      {
+        "name": "Reader",
+        "desc": "Live scores and the table",
+        "priceMonthly": "Free",
+        "priceYearly": "Free",
+        "period": "forever",
+        "features": [
+          "Live scores",
+          "Ball by ball",
+          "Squads",
+          "The table"
+        ],
+        "cta": "Open the scores"
+      },
+      {
+        "name": "Member",
+        "desc": "Archive and alerts",
+        "priceMonthly": "$4",
+        "priceYearly": "$34",
+        "period": "per month",
+        "features": [
+          "Everything in Reader",
+          "Two-season archive",
+          "Wicket and fifty alerts",
+          "No ads at all"
+        ],
+        "cta": "Become a member"
+      },
+      {
+        "name": "Club",
+        "desc": "For a league",
+        "priceMonthly": "$39",
+        "priceYearly": "$328",
+        "period": "per month",
+        "features": [
+          "Your league's fixtures",
+          "Team pages",
+          "Scorecard export",
+          "Named support"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you read",
+    "items": [
+      {
+        "q": "Which competitions do you cover?",
+        "a": "International Tests, ODIs and T20s, plus the main domestic leagues. The full list is on the scores page."
+      },
+      {
+        "q": "How fast are the scores?",
+        "a": "About three seconds behind the official feed during play. We would rather be three seconds late than wrong."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No. The score, the squads and the table are open. An account is only for the archive and alerts."
+      }
+    ]
+  },
+  "final": {
+    "title": "Open the scores",
+    "text": "Ball by ball, the squads and the table, on a page that loads on one bar.",
+    "cta": "Open the scores",
+    "note": "Free · No sign-up · No autoplay",
+    "photoAlt": "A cricket ball on the grass at the boundary"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Open the scores",
+    "errorRequired": "Enter your email to open the scores.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your scores link is on its way.",
+    "privacyNote": "We use your email only for the scores link and alerts you set."
+  },
+  "footer": {
+    "tagline": "Live cricket scores ball by ball, squads and the table, without the autoplay ads.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Boundary stores the email you give and the alerts you set, nothing else.",
+    "termsText": "This is a demo terms notice. Scores are provided for information and may lag the official feed by a few seconds."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your competition and your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample match",
+    "backTop": "Back to top"
+  }
+}

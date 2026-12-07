@@ -1,23 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Courier+Prime:wght@400;700&family=Cairo:wght@400;700&display=swap');
+@import 'tailwindcss';
 
 @theme {
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
-  --font-display: "Archivo", "Inter", system-ui, sans-serif;
-  --color-boundary: #d90429;
-  --color-boundary-dark: #a8001f;
-  --color-boundary-deep: #6e0013;
-  --color-pitch: #1d7a3d;
-  --color-cream: #fff7f5;
+  --font-display: 'Bebas Neue', 'Cairo', system-ui, sans-serif;
+  --font-sans: 'Inter', 'Cairo', system-ui, sans-serif;
+  --font-mono: 'Courier Prime', ui-monospace, monospace;
+  --color-paper: #f7f8f6;
+  --color-panel: #ffffff;
+  --color-ink: #10233f;
+  --color-muted: #5b6a80;
+  --color-line: #dfe4ea;
+  --color-accent: #c8102e;
+  --color-onaccent: #fff5f5;
+  --radius: 6px;
 }
 
 html { scroll-behavior: smooth; }
-body { font-family: var(--font-sans); background: #fff7f5; color: #1a0a0d; }
-h1, h2, h3, h4 { text-wrap: balance; font-family: var(--font-display); }
-p, li, span, dd { text-wrap: pretty; }
-
-.font-display { font-family: var(--font-display); }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-}
+body { background-color: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; font-weight: 600; }
+p { text-wrap: pretty; }
+html[dir='rtl'] body { font-family: 'Cairo', system-ui, sans-serif; }
+html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3 { font-family: 'Cairo', system-ui, sans-serif; letter-spacing: 0; }
+.mono { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+html[dir='rtl'] .mono { font-family: 'Cairo', system-ui, sans-serif; letter-spacing: 0; text-transform: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
